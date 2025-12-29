@@ -1,0 +1,5 @@
+{
+  "name": "FileTidy AI Organiser",
+  "description": "A powerful utility that physically organizes your local folders (Desktop/Downloads) using the File System Access API.",
+  "requestFramePermissions": []
+}

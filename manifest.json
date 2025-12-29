@@ -1,0 +1,17 @@
+
+{
+  "manifest_version": 3,
+  "name": "FileTidy AI Organiser",
+  "version": "1.0.0",
+  "description": "Automate your messy download folder using Python-inspired sorting logic.",
+  "permissions": ["sidePanel", "storage", "downloads"],
+  "action": {
+    "default_title": "Open FileTidy"
+  },
+  "side_panel": {
+    "default_path": "index.html"
+  },
+  "icons": {
+    "128": "https://cdn-icons-png.flaticon.com/128/2965/2965333.png"
+  }
+}
